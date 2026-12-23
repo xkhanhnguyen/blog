@@ -61,7 +61,7 @@ categories: jekyll update
 
 <div class="rj" markdown="1">
 
-Here is everything I finished in 2026, counted up from my Goodreads shelf. My favourites have their own post, [Best Books of 2026]({% link _posts/2026-12-22-best-books-of-2026.md %}). This one is just the numbers. :)
+Here is everything I finished in 2026, counted up from my Goodreads shelf. My favourites have their own post, [Best Books of 2026]({{ '/best-books-of-2026/' | relative_url }}). This one is just the numbers. :)
 
 <div class="rj-cards">
   <div class="rj-card"><b>102</b><span>finished this year</span></div>
